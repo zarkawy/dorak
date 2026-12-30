@@ -98,6 +98,10 @@ cd dorak
 - صيغة ملفات جلسات Claude غير موثّقة رسميًا، لذا قد يتطلب تحديث Claude تحديثًا هنا.
 - مشروع مستقل، غير تابع لـAnthropic أو YouTube.
 
+## الرخصة
+
+[MIT](LICENSE): يمكنك استخدام الكود وتعديله ونشره، بشرط الإبقاء على نص الرخصة واسم صاحبه.
+
 </div>
 
 ---
@@ -169,3 +173,7 @@ To give your projects their own pictures, put an image in `Resources` and add a 
 - Tested on an Intel Mac. The download also contains an Apple silicon build, which has not been tried on a real machine yet.
 - Claude's session files are not a documented format, so a Claude update may need an update here.
 - An independent project, not affiliated with Anthropic or YouTube.
+
+## License
+
+[MIT](LICENSE)
