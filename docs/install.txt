@@ -1,11 +1,25 @@
 تثبيت «دورك»
 
-محتاج: ماك بنظام macOS 14 أو أحدث، وبرنامج Claude على الماك.
+المتطلبات: نظام macOS 14 أو أحدث، وتطبيق Claude على الماك.
 
-1. اسحب Dorak على فولدر Applications.
-2. افتحه من Applications. الماك هيمنعه أول مرة لأنه مش من متجر Apple. دوس Done.
-3. افتح System Settings، وبعدها Privacy & Security، وانزل تحت لحد ما تلاقي Dorak، ودوس Open Anyway.
-4. وافق على الإشعارات لو طلبها.
+1. اسحب Dorak إلى مجلد Applications.
+2. افتحه من مجلد Applications. سيمنعه النظام في المرة الأولى لأنه غير موثّق من Apple. اضغط Done.
+3. افتح System Settings ثم Privacy & Security، وانتقل إلى أسفل الصفحة حتى تجد Dorak، واضغط Open Anyway.
+4. اسمح بالإشعارات إذا طُلب منك ذلك.
 
-الأيقونة هتظهر في الشريط اللي فوق. المدينة بتتغير من ⋯ وبعدها «الصلاة والأذكار».
-البرنامج بيقرا جلسات Claude من جهازك انت بس، وما بيبعتهاش لأي مكان.
+ستظهر الأيقونة في شريط القوائم أعلى الشاشة. لتغيير المدينة: زر ⋯ ثم «الصلاة والأذكار».
+يقرأ التطبيق جلسات Claude من جهازك فقط، ولا يرسلها إلى أي جهة.
+
+----------------------------------------
+
+Installing Dorak
+
+Needs macOS 14 or later and the Claude app.
+
+1. Drag Dorak to the Applications folder.
+2. Open it from Applications. macOS blocks it the first time because it is not notarized by Apple. Click Done.
+3. Open System Settings, then Privacy & Security, scroll down to Dorak and click Open Anyway.
+4. Allow notifications if asked.
+
+The icon appears in the menu bar. To change the city: the ⋯ button, then «الصلاة والأذكار».
+The app reads Claude sessions on your Mac only and sends them nowhere.
